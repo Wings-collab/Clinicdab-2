@@ -1,0 +1,22 @@
+{
+  "name": "clinic-manager",
+  "version": "1.0.0",
+  "main": "App.tsx",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "expo": "^50.0.0",
+    "expo-sqlite": "^13.2.0",
+    "react": "18.2.0",
+    "react-native": "0.73.0",
+    "@expo/vector-icons": "^14.0.0",
+    "@react-navigation/native": "^6.1.6",
+    "@react-navigation/bottom-tabs": "^6.5.11",
+    "react-native-safe-area-context": "4.8.0",
+    "react-native-screens": "3.29.0"
+  }
+}

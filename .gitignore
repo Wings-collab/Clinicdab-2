@@ -1,0 +1,16 @@
+# Dependencies
+/node_modules
+
+# Expo
+.expo
+.expo-shared
+
+# Build outputs
+android/
+ios/
+web-build/
+dist/
+
+# Misc
+*.log
+*.env
